@@ -14,10 +14,10 @@ class AccueilPage extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Icon(
-              Icons.shopping_basket,
-              size: 100,
-              color: Colors.red,
-            ),
+  Icons.shopping_cart_outlined,
+  size: 120,
+  color: Colors.indigo,
+),
 
             SizedBox(height: 20),
 
